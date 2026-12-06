@@ -1,0 +1,18 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-06 22:27 UTC
+Nmap scan report for scanme.nmap.org (45.33.32.156)
+Host is up (0.021s latency).
+Other addresses for scanme.nmap.org (not scanned): 2600:3c01::f03c:91ff:fe18:bb2f
+
+PORT   STATE SERVICE
+80/tcp open  http
+| http-headers: 
+|   Date: Sun, 06 Dec 2026 22:27:20 GMT
+|   Server: Apache/2.4.7 (Ubuntu)
+|   Accept-Ranges: bytes
+|   Vary: Accept-Encoding
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+
+Nmap done: 1 IP address (1 host up) scanned in 0.33 seconds

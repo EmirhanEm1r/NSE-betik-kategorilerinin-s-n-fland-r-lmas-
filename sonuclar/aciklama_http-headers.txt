@@ -1,0 +1,6 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-06 22:27 UTC
+
+http-headers
+Categories: discovery safe
+https://nmap.org/nsedoc/scripts/http-headers.html
+  Performs a HEAD request for the root folder ("/") of a web server and displays the HTTP headers returned.
